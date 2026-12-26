@@ -1,0 +1,80 @@
+[
+	{
+		"ID": "1",
+		"Description": "Echo (Go)",
+		"ExecutableFile": "C:\\FastCGITester\\go-FastCGI\\echo\\echo.exe",
+		"Host": "127.0.0.1",
+		"Port": "9000",
+		"ScriptFile": "",
+		"Argument01": "",
+		"Argument02": "",
+		"Argument03": "",
+		"Argument04": "",
+		"Argument05": ""
+	},
+	{
+		"ID": "2",
+		"Description": "Calculator (Go)",
+		"ExecutableFile": "C:\\FastCGITester\\go-FastCGI\\calculator\\calculator.exe",
+		"Host": "127.0.0.1",
+		"Port": "9000",
+		"ScriptFile": "",
+		"Argument01": "",
+		"Argument02": "",
+		"Argument03": "",
+		"Argument04": "",
+		"Argument05": ""
+	},
+	{
+		"ID": "3",
+		"Description": "Roman (PHP)",
+		"ExecutableFile": "C:\\php\\php-cgi.exe",
+		"Host": "127.0.0.1",
+		"Port": "5057",
+		"ScriptFile": "C:\\FastCGITester\\php-FastCGI\\roman\\index.php",
+		"Argument01": "-b",
+		"Argument02": "127.0.0.1:5057",
+		"Argument03": "",
+		"Argument04": "",
+		"Argument05": ""
+	},
+	{
+		"ID": "4",
+		"Description": "OpenWeather (PHP)",
+		"ExecutableFile": "C:\\php\\php-cgi.exe",
+		"Host": "127.0.0.1",
+		"Port": "7070",
+		"ScriptFile": "C:\\FastCGITester\\php-FastCGI\\openweather\\index.php",
+		"Argument01": "-b",
+		"Argument02": "127.0.0.1:7070",
+		"Argument03": "",
+		"Argument04": "",
+		"Argument05": ""
+	},
+	{
+		"ID": "5",
+		"Description": "PHP Info",
+		"ExecutableFile": "C:\\php\\php-cgi.exe",
+		"Host": "127.0.0.1",
+		"Port": "9090",
+		"ScriptFile": "C:\\FastCGITester\\php-FastCGI\\phpinfo\\index.php",
+		"Argument01": "-b",
+		"Argument02": "127.0.0.1:9090",
+		"Argument03": "",
+		"Argument04": "",
+		"Argument05": ""
+	},
+	{
+		"ID": "7",
+		"Description": "PIB Brasil (Free Pascal)",
+		"ExecutableFile": "C:\\FastCGITester\\freepascal-FastCGI\\pib\\pib.exe",
+		"Host": "127.0.0.1",
+		"Port": "9010",
+		"ScriptFile": "",
+		"Argument01": "",
+		"Argument02": "",
+		"Argument03": "",
+		"Argument04": "",
+		"Argument05": ""
+	}
+]

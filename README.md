@@ -1,0 +1,1 @@
+A desktop application developed in the Go programming language. The purpose of this application is to facilitate the testing of 32-bit and 64-bit FastCGI scripts/code designed for Windows and Linux operating systems.

@@ -1,0 +1,422 @@
+[
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202304,
+    "D3N": "4 trimestre 2023",
+    "V": 141.29
+  },
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202401,
+    "D3N": "1 trimestre 2024",
+    "V": 134.47
+  },
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202402,
+    "D3N": "2 trimestre 2024",
+    "V": 142.81
+  },
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202403,
+    "D3N": "3 trimestre 2024",
+    "V": 150.41
+  },
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202404,
+    "D3N": "4 trimestre 2024",
+    "V": 144.34
+  },
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202501,
+    "D3N": "1 trimestre 2025",
+    "V": 137.69
+  },
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202502,
+    "D3N": "2 trimestre 2025",
+    "V": 143.76
+  },
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202503,
+    "D3N": "3 trimestre 2025",
+    "V": 154.1
+  },
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202504,
+    "D3N": "4 trimestre 2025",
+    "V": 146.37
+  },
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202601,
+    "D3N": "1 trimestre 2026",
+    "V": 139.85
+  },
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202602,
+    "D3N": "2 trimestre 2026",
+    "V": 146.35
+  },
+  {
+    "D2C": 90691,
+    "D2N": "Indústria",
+    "D3C": 202603,
+    "D3N": "3 trimestre 2026",
+    "V": 156.26
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202304,
+    "D3N": "4 trimestre 2023",
+    "V": 198.14
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202401,
+    "D3N": "1 trimestre 2024",
+    "V": 192.65
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202402,
+    "D3N": "2 trimestre 2024",
+    "V": 198.16
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202403,
+    "D3N": "3 trimestre 2024",
+    "V": 205.03
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202404,
+    "D3N": "4 trimestre 2024",
+    "V": 205.03
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202501,
+    "D3N": "1 trimestre 2025",
+    "V": 197.11
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202502,
+    "D3N": "2 trimestre 2025",
+    "V": 202.44
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202503,
+    "D3N": "3 trimestre 2025",
+    "V": 208.85
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202504,
+    "D3N": "4 trimestre 2025",
+    "V": 210.16
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202601,
+    "D3N": "1 trimestre 2026",
+    "V": 202.04
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202602,
+    "D3N": "2 trimestre 2026",
+    "V": 206.15
+  },
+  {
+    "D2C": 90696,
+    "D2N": "Serviços",
+    "D3C": 202603,
+    "D3N": "3 trimestre 2026",
+    "V": 209.92
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202304,
+    "D3N": "4 trimestre 2023",
+    "V": 153.53
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202401,
+    "D3N": "1 trimestre 2024",
+    "V": 149.34
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202402,
+    "D3N": "2 trimestre 2024",
+    "V": 156.31
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202403,
+    "D3N": "3 trimestre 2024",
+    "V": 160.68
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202404,
+    "D3N": "4 trimestre 2024",
+    "V": 161.1
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202501,
+    "D3N": "1 trimestre 2025",
+    "V": 154.22
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202502,
+    "D3N": "2 trimestre 2025",
+    "V": 156.89
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202503,
+    "D3N": "3 trimestre 2025",
+    "V": 163.97
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202504,
+    "D3N": "4 trimestre 2025",
+    "V": 156.34
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202601,
+    "D3N": "1 trimestre 2026",
+    "V": 154.53
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202602,
+    "D3N": "2 trimestre 2026",
+    "V": 158.1
+  },
+  {
+    "D2C": 90694,
+    "D2N": "Construção",
+    "D3C": 202603,
+    "D3N": "3 trimestre 2026",
+    "V": 167.28
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202304,
+    "D3N": "4 trimestre 2023",
+    "V": 156.39
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202401,
+    "D3N": "1 trimestre 2024",
+    "V": 334.28
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202402,
+    "D3N": "2 trimestre 2024",
+    "V": 311.67
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202403,
+    "D3N": "3 trimestre 2024",
+    "V": 247.07
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202404,
+    "D3N": "4 trimestre 2024",
+    "V": 153.6
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202501,
+    "D3N": "1 trimestre 2025",
+    "V": 370.37
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202502,
+    "D3N": "2 trimestre 2025",
+    "V": 344.77
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202503,
+    "D3N": "3 trimestre 2025",
+    "V": 272.85
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202504,
+    "D3N": "4 trimestre 2025",
+    "V": 167.8
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202601,
+    "D3N": "1 trimestre 2026",
+    "V": 383.43
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202602,
+    "D3N": "2 trimestre 2026",
+    "V": 371.18
+  },
+  {
+    "D2C": 90687,
+    "D2N": "Agropecuária",
+    "D3C": 202603,
+    "D3N": "3 trimestre 2026",
+    "V": 290.45
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202304,
+    "D3N": "4 trimestre 2023",
+    "V": 164.98
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202401,
+    "D3N": "1 trimestre 2024",
+    "V": 158.09
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202402,
+    "D3N": "2 trimestre 2024",
+    "V": 165.67
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202403,
+    "D3N": "3 trimestre 2024",
+    "V": 176.49
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202404,
+    "D3N": "4 trimestre 2024",
+    "V": 172.3
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202501,
+    "D3N": "1 trimestre 2025",
+    "V": 161.85
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202502,
+    "D3N": "2 trimestre 2025",
+    "V": 167.39
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202503,
+    "D3N": "3 trimestre 2025",
+    "V": 178.72
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202504,
+    "D3N": "4 trimestre 2025",
+    "V": 171.98
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202601,
+    "D3N": "1 trimestre 2026",
+    "V": 163.79
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202602,
+    "D3N": "2 trimestre 2026",
+    "V": 168.88
+  },
+  {
+    "D2C": 90697,
+    "D2N": "Comércio",
+    "D3C": 202603,
+    "D3N": "3 trimestre 2026",
+    "V": 175.77
+  }
+]

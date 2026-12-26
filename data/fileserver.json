@@ -1,0 +1,27 @@
+[
+	{
+		"ID": "1",
+		"Pattern": "/resources/",
+		"Directory": "C:\\FastCGITester\\php-FastCGI\\openweather\\resources"
+	},
+	{
+		"ID": "2",
+		"Pattern": "/aid/",
+		"Directory": "C:\\FastCGITester\\freepascal-FastCGI\\pib\\aid"
+	},
+	{
+		"ID": "3",
+		"Pattern": "",
+		"Directory": ""
+	},
+	{
+		"ID": "4",
+		"Pattern": "",
+		"Directory": ""
+	},
+	{
+		"ID": "5",
+		"Pattern": "",
+		"Directory": ""
+	}
+]
