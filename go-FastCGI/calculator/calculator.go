@@ -109,10 +109,6 @@ func mainHTML(number1 any, number2 any, result any) string {
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<!--
-		<link rel="icon" type="image/x-icon" href="/shared-assets/calculator/images/favicon.png">
-		--!>
-		<link rel="icon" type="image/x-icon" href="data:image/x-icon;base64,AAABAAEAMDAAAAEAIACoJQAAFgAAACgAAAAwAAAAYAAAAAEAIAAAAAAAgCUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wUAAAAAAAAAAAAAAAAAAAAAXZfoT1+X6eZgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlfl+nmXZfoTwAAAAAAAAAAX5fp5mCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/X5fp5gAAAABmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v/Z5vr/3ur6/26h6/9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/22g6//e6vr/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v/e6fr//////+Pt+/9toOv/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/baHr/+Pt+///////3ur6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9toOv/4+37///////j7fv/baDr/2CY6v9gmOr/YJjq/2CY6v9toOv/4+37///////j7fv/bqHr/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/2eb5//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+/9nm+v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/baDr/+Pt+///////4+37/22h6/9gmOr/YJjq/22g6//j7fv//////+Pt+/9toOv/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/2Ob5//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+/9nm+v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/22g6//j7fv//////+Pt+/9toOv/baHr/+Pt+///////4+37/22h6/9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9toOv/4+37///////j7fv/4+37///////j7fv/baHr/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/baDr/+Pt+////////////+Pt+/9toOv/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/baHr/+Pt+////////////+Pt+/9toev/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9toOv/4+37///////j7fv/4+37///////j7fv/baHr/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/22g6//j7fv//////+Pt+/9toOv/baDr/+Pt+///////4+37/26h6/9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/baHr/+Pt+///////4+37/22h6/9gmOr/YJjq/22g6//j7fv//////+Pt+/9toev/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/2eb6//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+/9nm+v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9toOv/4+37///////j7fv/baHr/2CY6v9gmOr/YJjq/2CY6v9toOv/4+37///////j7fv/baHr/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/2eb6//7+/v/+/v7//v7+//7+/v/+/v7//v7+//7+/v/+/v7//v7+//7+/v/+/v7//v7+/9nm+v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v/e6vr//////+Pt+/9toOv/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/baDr/+Pt+///////3ur6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v/Z5vr/3un6/26h6/9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/22g6//e6fr/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/Z5vr/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v/+/v7/+/3+/2ac6v9jmur/Y5rq/2Oa6v9jmur/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v/Z5vr/+/z+//v8/v/7/P7/+/z+//v8/v/+/v7//v7+//v9/v/7/P7/+/z+//v8/v/7/P7/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/2eb6//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+/9nm+v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v/Z5vr//v7+//7+/v/+/v7//v7+//7+/v/+/v7//v7+//7+/v/+/v7//v7+//7+/v/+/v7/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/2eb6//7+/v/+/v7//v7+//7+/v/+/v7//v7+//7+/v/+/v7//v7+//7+/v/+/v7//v7+/9nm+v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/Z5vr/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wUAAAAAX5fp5mCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/X5fp5gAAAAAAAAAAXZfoT1+X6eZgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlfl+nmXZfoTwAAAAAAAAAAAAAAAAAAAABmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wUAAAAAAAAAAAAAAADgAAAAAAcAAIAAAAAAAQAAgAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAEAAIAAAAAAAQAA4AAAAAAHAAA=">
 		<title>Calculator</title>
 		<style>
 		*,
@@ -256,8 +252,159 @@ func mainHTML(number1 any, number2 any, result any) string {
 			}
 		}
 		</style>
+		<script>
+		function getFavicon() {
+		    let s = '';
+			s += 'data:image/x-icon;base64,';
+			s += 'AAABAAEAMDAAAAEAIACoJQAAFgAAACgAAAAwAAAAYAAAAAEAIAAAAAAAgCUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
+			s += 'Bmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVm';
+			s += 'mf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf';
+			s += '8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wUAAAAAAAAAAAAAAAAAAAAAXZfoT1+X6eZgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5';
+			s += 'YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJ';
+			s += 'fq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlfl+nmXZfo';
+			s += 'TwAAAAAAAAAAX5fp5mCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY';
+			s += '6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/X5fp5gAAAABmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v';
+			s += '9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9g';
+			s += 'mOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmO';
+			s += 'r/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/';
+			s += 'YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJ';
+			s += 'jq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq';
+			s += '+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY';
+			s += '6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v/Z5vr/3ur6/26h6/';
+			s += '9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/22g6//e6vr/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9g';
+			s += 'mOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmO';
+			s += 'r/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v/e6fr//////+Pt+/9toOv/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/';
+			s += 'baHr/+Pt+///////3ur6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5';
+			s += 'rq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq';
+			s += '/2CY6v9toOv/4+37///////j7fv/baDr/2CY6v9gmOr/YJjq/2CY6v9toOv/4+37///////j7fv/bqHr/2CY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/2eb5//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+/9nm';
+			s += '+v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/baDr/+Pt+///////4+37/22h6/';
+			s += '9gmOr/YJjq/22g6//j7fv//////+Pt+/9toOv/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/2Ob5//v8/v/7';
+			s += '/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+/9nm+v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf';
+			s += '8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/22g6//j7fv//////+Pt+/9toOv/baHr/+Pt+///////4+37/22h6/9gmOr/';
+			s += 'YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5';
+			s += 'rq/2Oa6v9jmur/Y5rq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq';
+			s += '/2CY6v9toOv/4+37///////j7fv/4+37///////j7fv/baHr/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY';
+			s += '6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/baDr/+Pt+////////////+Pt+/';
+			s += '9toOv/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9g';
+			s += 'mOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmO';
+			s += 'r/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/baHr/+Pt+////////////+Pt+/9toev/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/';
+			s += 'YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJ';
+			s += 'jq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9toOv/4+37';
+			s += '///////j7fv/4+37///////j7fv/baHr/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ';
+			s += '/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/22g6//j7fv//////+Pt+/9toOv/baDr/+Pt+///////4+37/26h6/';
+			s += '9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v9j';
+			s += 'mur/Y5rq/2Oa6v9jmur/Y5rq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmO';
+			s += 'r/baHr/+Pt+///////4+37/22h6/9gmOr/YJjq/22g6//j7fv//////+Pt+/9toev/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/';
+			s += 'YJjq/2CY6v9gmOr/2eb6//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+/9nm+v9gmOr/YJ';
+			s += 'jq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9toOv/4+37///////j7fv/baHr/2CY6v9gmOr/YJjq';
+			s += '/2CY6v9toOv/4+37///////j7fv/baHr/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/2eb6//7+/v/+/v7//v7+//';
+			s += '7+/v/+/v7//v7+//7+/v/+/v7//v7+//7+/v/+/v7//v7+/9nm+v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY';
+			s += '6v9gmOr/YJjq/2CY6v/e6vr//////+Pt+/9toOv/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/baDr/+Pt+///////3ur6/2CY6v';
+			s += '9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9g';
+			s += 'mOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v/Z5vr/3un6/26h6/9gmO';
+			s += 'r/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/22g6//e6fr/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/';
+			s += 'YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJ';
+			s += 'fq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq';
+			s += '/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY';
+			s += '6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v';
+			s += '9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9g';
+			s += 'mOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmO';
+			s += 'r/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/';
+			s += 'YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJ';
+			s += 'fq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq';
+			s += '/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY';
+			s += '6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v';
+			s += '9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9g';
+			s += 'mOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmO';
+			s += 'r/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/';
+			s += 'YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJ';
+			s += 'jq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq';
+			s += '/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY';
+			s += '6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v';
+			s += '9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVm';
+			s += 'mf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/Z5vr/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmO';
+			s += 'r/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/';
+			s += 'YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJ';
+			s += 'jq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq';
+			s += '/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa';
+			s += '6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v';
+			s += '9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9g';
+			s += 'mOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmO';
+			s += 'r/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/';
+			s += 'YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJ';
+			s += 'jq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq';
+			s += '/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+W';
+			s += 'aZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v/+/v7/+/3+/2ac6v9jmur/Y5rq/2Oa';
+			s += '6v9jmur/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2Oa6v9jmur/Y5rq/2Oa6v9jmur/Y5rq/2Oa6v';
+			s += '9jmur/Y5rq/2Oa6v9jmur/Y5rq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v/Z';
+			s += '5vr/+/z+//v8/v/7/P7/+/z+//v8/v/+/v7//v7+//v9/v/7/P7/+/z+//v8/v/7/P7/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmO';
+			s += 'r/YJjq/2CY6v9gmOr/2eb6//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+//v8/v/7/P7/+/z+/9nm+v9gmOr/';
+			s += 'YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v/Z5vr//v7+//7+/v/+/v7//v7+//7+/v/+/v7//v';
+			s += '7+//7+/v/+/v7//v7+//7+/v/+/v7/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/2eb6//7+/v/+/v7//v7+';
+			s += '//7+/v/+/v7//v7+//7+/v/+/v7//v7+//7+/v/+/v7//v7+/9nm+v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+W';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY';
+			s += '6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v';
+			s += '9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9g';
+			s += 'mOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmO';
+			s += 'r/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/';
+			s += 'YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJ';
+			s += 'jq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq';
+			s += '/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY';
+			s += '6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v';
+			s += '9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/+';
+			s += '/v7/+/z+/2Oa6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmO';
+			s += 'r/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8F';
+			s += 'YJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v/Z5vr/2eb6/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJ';
+			s += 'jq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq';
+			s += '/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY';
+			s += '6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v';
+			s += '9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9g';
+			s += 'mOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmO';
+			s += 'r/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wVmmf8FYJfq+WCY6v9gmOr/';
+			s += 'YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJ';
+			s += 'jq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq';
+			s += '/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJfq+WaZ/wUAAAAAX5fp5mCY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2';
+			s += 'CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY';
+			s += '6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/YJjq/2CY6v9gmOr/X5fp5gAAAA';
+			s += 'AAAAAAXZfoT1+X6eZgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlg';
+			s += 'l+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+';
+			s += 'r5YJfq+WCX6vlgl+r5YJfq+WCX6vlgl+r5YJfq+WCX6vlfl+nmXZfoTwAAAAAAAAAAAAAAAAAAAABmmf8FZpn/BWaZ/wVmmf8F';
+			s += 'Zpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZp';
+			s += 'n/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/BWaZ/wVmmf8FZpn/';
+			s += 'BWaZ/wUAAAAAAAAAAAAAAADgAAAAAAcAAIAAAAAAAQAAgAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
+			s += 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
+			s += 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
+			s += 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
+			s += 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
+			s += 'AAAAAAAAAAAACAAAAAAAEAAIAAAAAAAQAA4AAAAAAHAAA=';
+            return s;			
+		}	
+		function setFavicon() {
+		    let type = 'image/x-icon'
+			let link = document.querySelector('link[rel~="icon"]');
+			if (!link) {
+				link = document.createElement('link');
+				link.rel = 'icon';
+				document.head.appendChild(link);
+			}
+			link.type = type;
+			link.href = getFavicon();
+		}			
+		</script>
 	</head>
 	<body>
+		<script>setFavicon();</script>
 		<div class="card">
 			<h3>Calculator</h3>
 			<form id="mainForm" name="mainForm" method="POST">
