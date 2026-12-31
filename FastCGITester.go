@@ -305,7 +305,7 @@ func main() {
 	loadParameters()
 	application := app.New()
 	window = application.NewWindow("FastCGITester")
-	faviconPath := filepath.Join(basePath(), "favicon.png")
+	faviconPath := filepath.Join(basePath(), "images", "favicon.png")
 	resource, err := fyne.LoadResourceFromPath(faviconPath)
 	if err == nil {
 		window.SetIcon(resource)
